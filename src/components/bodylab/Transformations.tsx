@@ -175,7 +175,6 @@ export function Transformations() {
                 const offset = i - activeIndex;
                 const isActive = offset === 0;
                 const isNext = offset === 1;
-                const isPrev = offset === -1;
                 const isVisible = Math.abs(offset) <= 1;
 
                 if (!isVisible) return null;
