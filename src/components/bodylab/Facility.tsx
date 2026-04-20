@@ -98,25 +98,31 @@ export function Facility() {
 
         {/* Equipment Roster - Mobile: Progressive Disclosure with details/summary */}
         <div className="md:hidden space-y-0 border border-[#333333]">
-          {equipment.map((cat) => (
+          {equipment.map((cat, idx) => (
             <details
               key={cat.category}
               className="group border-b border-[#333333] last:border-b-0 bg-black"
             >
-              <summary className="flex items-center justify-between p-4 bg-[#111111] cursor-pointer list-none select-none">
-                <h3 className="font-heading text-lg text-white uppercase tracking-tight">
-                  {cat.category}
-                </h3>
-                <span className="text-white text-xl leading-none transition-transform duration-200 group-open:rotate-45">
+              <summary className="flex items-center justify-between p-4 bg-[#0d0d0d] cursor-pointer list-none select-none hover:bg-[#111111]">
+                <div className="flex items-center gap-3">
+                  <span className="inline-block w-5 h-5 bg-[#DC2626] text-black text-[10px] font-bold flex items-center justify-center shrink-0">
+                    {String(idx + 1).padStart(2, '0')}
+                  </span>
+                  <h3 className="font-heading text-lg text-white uppercase tracking-tight">
+                    {cat.category}
+                  </h3>
+                </div>
+                <span className="text-[#DC2626] text-xl leading-none font-bold transition-transform duration-200 group-open:rotate-45 inline-block">
                   +
                 </span>
               </summary>
-              <ul className="divide-y divide-[#333333]">
+              <ul className="divide-y divide-[#1a1a1a]">
                 {cat.items.map((item) => (
                   <li
                     key={item}
-                    className="px-4 py-3 text-[#D1D5DB] text-sm"
+                    className="px-4 py-3 text-[#9CA3AF] text-sm flex items-center gap-2"
                   >
+                    <span className="text-[#DC2626] text-xs">—</span>
                     {item}
                   </li>
                 ))}
