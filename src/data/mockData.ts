@@ -66,33 +66,33 @@ export interface Review {
 export const reviews: Review[] = [
   {
     id: '1',
-    name: 'Vadushan',
+    name: 'Richard Uren',
     rating: 5,
-    text: 'Great gym. Adequately equipped and well maintained. Great service with friendly staff.',
+    text: 'New equipment. Cables all good. Dumbbells 2.5 to 30kg. Enough benches, Smith machine. Barbells. I would use this gym again.',
   },
   {
     id: '2',
-    name: 'Ahmed Rhan Rihan',
+    name: 'Panduka Wickramasinghe',
     rating: 5,
-    text: 'The gym has wide range of equipments (machines) compared to other gyms in the area.',
+    text: 'This gym has enough weight training machines and a treadmill, and the trainers are friendly and helpful. The cost is also reasonable.',
   },
   {
     id: '3',
-    name: 'Puravajan Sugumaran',
+    name: 'Mohamed Ilham',
     rating: 5,
-    text: 'There are many machines available for work out.',
+    text: 'CrossFit and workouts can be done! Have enough machines and enough place to settle down. Clean!',
   },
   {
     id: '4',
-    name: 'Kasun Perera',
+    name: 'Chamara Senadeera',
     rating: 5,
-    text: 'Best gym in Kengalla. Trainers know what they\'re doing. Equipment is top notch.',
+    text: 'One of most equipped gym in Kandy. Pleasant and enjoyable place for your workout.',
   },
   {
     id: '5',
-    name: 'Amali Fernando',
+    name: 'Kohila Balasubramaniam',
     rating: 5,
-    text: 'Transformed my body in 3 months. The personal training here is exceptional.',
+    text: 'Well equipped unisex gym, trustworthy place, cool trainers & safe place for ladies.',
   },
 ];
 
@@ -107,10 +107,11 @@ export const equipment: Equipment[] = [
     items: [
       'Olympic Barbell Sets',
       'Power Rack & Squat Stands',
-      'Dumbbells (2kg - 50kg)',
+      'Dumbbells (2.5kg - 30kg)',
       'Bench Press Stations',
       'Leg Press Machine',
       'Cable Crossover',
+      'Smith Machine',
     ],
   },
   {
@@ -137,9 +138,11 @@ export const equipment: Equipment[] = [
 ];
 
 export const contactInfo = {
-  phone1: '076 541 3236',
-  phone2: '+94 76 915 3271',
-  address: 'No.09, Digana road, Balagolla, Kengalla 20188',
-  hours: 'Opens 8:00 AM',
-  instagram: '@bodylab_fitnessnetwork',
+  phone1: '077 198 3017',
+  phone2: '077 198 3017',
+  address: '82 A26, Kundasale 20168',
+  address2: 'Raja Mawatha, Tennekumbura',
+  hours: 'Open · Closes 10 PM',
+  instagram: '@elite_gym_kandy',
+  facebook: 'ELITE GYM - Kandy',
 };

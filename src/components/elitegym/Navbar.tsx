@@ -54,10 +54,10 @@ export function Navbar() {
               className="flex flex-col items-start group"
             >
               <span className="font-heading text-2xl tracking-tight text-white leading-none group-hover:text-[#DC2626] transition-none">
-                BODYLAB
+                ELITE GYM
               </span>
               <span className="text-[9px] tracking-[0.25em] text-[#555555] uppercase">
-                Fitness Network
+                Kandy
               </span>
             </button>
 
@@ -135,7 +135,7 @@ export function Navbar() {
             className="font-heading text-[35vw] uppercase leading-none"
             style={{ WebkitTextStroke: '1px #111111', color: 'transparent' }}
           >
-            BL
+            EG
           </span>
         </div>
 
@@ -180,7 +180,7 @@ export function Navbar() {
               onClick={() => scrollToSection('#join')}
               className="btn-mechanical-primary w-full justify-center text-lg py-5"
             >
-              Join BodyLab Now
+              Join Elite Gym Now
             </button>
             <p className="text-[#444444] text-xs text-center mt-4 uppercase tracking-[0.2em]">
               No Contracts · No Hidden Fees

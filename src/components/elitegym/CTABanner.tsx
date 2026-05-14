@@ -60,7 +60,7 @@ export function CTABanner() {
 
               {/* Subtext */}
               <p className="text-white/70 text-lg mb-10 max-w-lg">
-                Take the first step towards a healthier, stronger you. Join BodyLab today
+                Take the first step towards a healthier, stronger you. Join Elite Gym today
                 and experience the difference.
               </p>
 
@@ -101,10 +101,10 @@ export function CTABanner() {
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
                 <a
-                  href="tel:+94765413236"
+                  href="tel:0771983017"
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white/10 text-white font-semibold text-lg border border-white/20 hover:bg-white/20 transition-all duration-300"
                 >
-                  <span>Call +94 76 541 3236</span>
+                  <span>Call 077 198 3017</span>
                 </a>
               </div>
             </div>

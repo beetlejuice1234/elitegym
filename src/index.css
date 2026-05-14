@@ -97,7 +97,7 @@
   100% { transform: scale(1) translateX(0); }
 }
 
-/* BODY - Slams from left */
+/* ELITE - Slams from left */
 .splash-body {
   font-family: 'Anton', 'Impact', sans-serif;
   font-size: clamp(4rem, 15vw, 12rem);
@@ -118,7 +118,7 @@
   100% { transform: translateX(0); }
 }
 
-/* LAB - Slams from right */
+/* GYM - Slams from right */
 .splash-lab {
   font-family: 'Anton', 'Impact', sans-serif;
   font-size: clamp(4rem, 15vw, 12rem);

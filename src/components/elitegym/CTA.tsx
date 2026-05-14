@@ -29,7 +29,7 @@ export function CTA() {
                 Call {contactInfo.phone1}
               </a>
               <a
-                href={`https://www.google.com/maps/search/?api=1&query=BodyLab+Fitness+Network+Balagolla`}
+                href={`https://www.google.com/maps/search/?api=1&query=ELITE+GYM+Kundasale`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-mechanical"
@@ -45,7 +45,7 @@ export function CTA() {
           >
             <img
               src="/facility.jpg"
-              alt="BodyLab Facility"
+              alt="Elite Gym Facility"
               className="absolute inset-0 w-full h-full object-cover grayscale"
             />
             <div className="absolute inset-0 bg-black/40" />

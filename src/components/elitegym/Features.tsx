@@ -54,7 +54,7 @@ export function Features() {
           }`}
         >
           <span className="inline-block text-xs font-semibold tracking-[0.3em] uppercase text-brand-lime mb-4">
-            Why Choose BodyLab
+            Why Choose Elite Gym
           </span>
           <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 text-balance">
             Built for <span className="text-brand-blue">Results</span>
@@ -78,7 +78,7 @@ export function Features() {
           <div className="lg:col-span-2 lg:row-span-2 relative rounded-3xl overflow-hidden group min-h-[400px] lg:min-h-[600px]">
             <img
               src="/facility-exterior.jpg"
-              alt="BodyLab Facility Exterior"
+              alt="Elite Gym Facility Exterior"
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-brand-charcoal via-brand-charcoal/40 to-transparent" />
@@ -87,13 +87,13 @@ export function Features() {
             <div className="absolute bottom-6 left-6 right-6 p-6 rounded-2xl glass border border-white/10">
               <div className="flex items-center gap-2 mb-3">
                 <MapPin className="w-5 h-5 text-brand-lime" />
-                <span className="text-sm text-white/70">No.09, Digana Road, Balagolla</span>
+                <span className="text-sm text-white/70">82 A26, Kundasale</span>
               </div>
               <h3 className="font-heading text-2xl font-bold text-white mb-2">
                 Locally Owned, Globally Equipped
               </h3>
               <p className="text-white/60 text-sm">
-                Discover the BodyLab difference. Premium equipment meets local community spirit.
+                Discover the Elite Gym difference. Premium equipment meets local community spirit.
               </p>
             </div>
           </div>

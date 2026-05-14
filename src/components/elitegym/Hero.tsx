@@ -31,7 +31,7 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         <img
           src="/hero-brutalist.jpg"
-          alt="Heavy lifting at BodyLab"
+          alt="Heavy lifting at Elite Gym"
           className="w-full h-full object-cover"
           style={{ filter: 'brightness(0.55)' }}
         />
@@ -62,7 +62,7 @@ export function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full bg-[#DC2626] opacity-75" />
               <span className="relative inline-flex h-1.5 w-1.5 bg-[#DC2626]" />
             </span>
-            Balagolla's Premier Gym
+            Kundasale's Premier Gym
           </span>
         </div>
 
@@ -88,7 +88,7 @@ export function Hero() {
             transition: 'opacity 0.6s ease 0.35s, transform 0.6s ease 0.35s',
           }}
         >
-          No gimmicks. Just heavy iron, expert programming, and proven transformations in Balagolla.
+          No gimmicks. Just heavy iron, expert programming, and proven transformations in Kundasale, Kandy.
         </p>
 
         {/* CTAs */}

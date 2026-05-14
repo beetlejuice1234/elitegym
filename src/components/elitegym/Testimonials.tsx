@@ -14,7 +14,7 @@ const testimonials: Testimonial[] = [
   {
     id: '1',
     name: 'Kasun',
-    city: 'Kengalla',
+    city: 'Kundasale',
     rating: 5,
     quote: 'Great Service 💪🏻 The best equipment in the area.',
     service: 'Monthly Membership',
@@ -22,7 +22,7 @@ const testimonials: Testimonial[] = [
   {
     id: '2',
     name: 'Dinesh',
-    city: 'Balagolla',
+    city: 'Tennekumbura',
     rating: 5,
     quote: 'Perfect atmosphere for serious lifting.',
     service: 'Annual Plan',
@@ -30,7 +30,7 @@ const testimonials: Testimonial[] = [
   {
     id: '3',
     name: 'Amali',
-    city: 'Digana',
+    city: 'Kandy',
     rating: 5,
     quote: 'Trainers are super helpful and the place is always clean.',
     service: 'Personal Training',
@@ -46,7 +46,7 @@ const testimonials: Testimonial[] = [
   {
     id: '5',
     name: 'Chamara',
-    city: 'Kengalla',
+    city: 'Kundasale',
     rating: 5,
     quote: 'Love the morning hours. Let\'s me train before work.',
     service: 'Monthly Membership',
@@ -54,7 +54,7 @@ const testimonials: Testimonial[] = [
   {
     id: '6',
     name: 'Senuri',
-    city: 'Balagolla',
+    city: 'Tennekumbura',
     rating: 5,
     quote: 'Great community feel. I never feel intimidated.',
     service: 'Quarterly Plan',
@@ -62,7 +62,7 @@ const testimonials: Testimonial[] = [
   {
     id: '7',
     name: 'Ruwan',
-    city: 'Digana',
+    city: 'Kandy',
     rating: 5,
     quote: 'Diet plan got me completely shredded.',
     service: 'Diet Plan Consultation',
@@ -70,7 +70,7 @@ const testimonials: Testimonial[] = [
   {
     id: '8',
     name: 'Lahiru',
-    city: 'Kengalla',
+    city: 'Kundasale',
     rating: 5,
     quote: 'Solid vibe, good music, heavy weights.',
     service: 'Monthly Membership',
@@ -78,7 +78,7 @@ const testimonials: Testimonial[] = [
   {
     id: '9',
     name: 'Tharindu',
-    city: 'Balagolla',
+    city: 'Tennekumbura',
     rating: 5,
     quote: 'Affordable and top tier. Couldn\'t ask for more.',
     service: 'Annual Plan',
@@ -198,7 +198,7 @@ export function Testimonials() {
             What Our <span className="text-brand-blue">Community</span> Says
           </h2>
           <p className="text-white/60 text-lg max-w-2xl mx-auto">
-            Real stories from real members who have transformed their lives at BodyLab.
+            Real stories from real members who have transformed their lives at Elite Gym.
           </p>
         </div>
 

@@ -386,11 +386,11 @@ export function MacroCalculator() {
                   </div>
 
                   <p className="text-[#333333] text-[10px] uppercase tracking-wider mt-4 leading-relaxed">
-                    Based on Mifflin-St Jeor formula. Consult a BodyLab trainer for a personalised plan.
+                    Based on Mifflin-St Jeor formula. Consult an Elite Gym trainer for a personalised plan.
                   </p>
 
-                  <a href="tel:0765413236" className="btn-mechanical w-full mt-4 py-3 text-sm text-center">
-                    Get a Custom Plan — 076 541 3236
+                  <a href="tel:0771983017" className="btn-mechanical w-full mt-4 py-3 text-sm text-center">
+                    Get a Custom Plan — 077 198 3017
                   </a>
                 </div>
               </div>
@@ -660,8 +660,8 @@ export function MacroCalculator() {
 
               {/* Actions */}
               <div className="p-4 flex flex-col gap-3 border-t border-[#222222]">
-                <a href="tel:0765413236" className="btn-mechanical w-full py-3 text-sm text-center">
-                  Get a Custom Plan — 076 541 3236
+                <a href="tel:0771983017" className="btn-mechanical w-full py-3 text-sm text-center">
+                  Get a Custom Plan — 077 198 3017
                 </a>
                 <button
                   onClick={() => { setCalculated(false); setMobileStep(0); setResult(null); }}

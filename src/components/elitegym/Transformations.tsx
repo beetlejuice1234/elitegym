@@ -101,7 +101,7 @@ export function Transformations() {
             </p>
             <p className="text-[#9CA3AF] text-sm leading-relaxed">
               Dramatic muscle gain through structured progressive overload training
-              and personalized nutrition programming at BodyLab.
+              and personalized nutrition programming at Elite Gym.
             </p>
           </div>
 

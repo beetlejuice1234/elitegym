@@ -36,7 +36,7 @@ export function Facility() {
           <div className="lg:w-9/12 aspect-[16/9] border-2 border-[#333333] overflow-hidden">
             <img
               src="/facility.jpg"
-              alt="BodyLab Facility"
+              alt="Elite Gym Facility"
               className="w-full h-full object-cover tile-image"
             />
           </div>
@@ -145,10 +145,10 @@ export function Facility() {
               Walk in. We'll show you around.
             </p>
             <a
-              href="tel:0765413236"
+              href="tel:0771983017"
               className="btn-mechanical-primary inline-flex"
             >
-              Call 076 541 3236
+              Call 077 198 3017
             </a>
           </div>
         </div>
@@ -160,23 +160,27 @@ export function Facility() {
           {[...Array(4)].map((_, i) => (
             <span key={i} className="inline-block">
               <span className="font-heading text-2xl text-white mx-4">
+                Cardio Training
+              </span>
+              <span className="text-[#DC2626] mx-2">•</span>
+              <span className="font-heading text-2xl text-white mx-4">
+                Crossfit
+              </span>
+              <span className="text-[#DC2626] mx-2">•</span>
+              <span className="font-heading text-2xl text-white mx-4">
                 Bodybuilding
               </span>
               <span className="text-[#DC2626] mx-2">•</span>
               <span className="font-heading text-2xl text-white mx-4">
-                Powerlifting
+                Strength &amp; Conditioning
               </span>
               <span className="text-[#DC2626] mx-2">•</span>
               <span className="font-heading text-2xl text-white mx-4">
-                Personal Training
+                Diet Plans
               </span>
               <span className="text-[#DC2626] mx-2">•</span>
               <span className="font-heading text-2xl text-white mx-4">
-                Dietary Guidance
-              </span>
-              <span className="text-[#DC2626] mx-2">•</span>
-              <span className="font-heading text-2xl text-white mx-4">
-                Strength & Conditioning
+                Injury Rehab
               </span>
               <span className="text-[#DC2626] mx-2">•</span>
             </span>

@@ -42,14 +42,14 @@ export function Reviews() {
 
           {/* 5.0 Rating Display */}
           <div className="flex items-center gap-4 border-2 border-white bg-black p-4 self-start md:self-auto">
-            <div className="font-heading text-5xl text-white">5.0</div>
+            <div className="font-heading text-5xl text-white">4.8</div>
             <div>
               <div className="flex gap-1 mb-1">
                 {[...Array(5)].map((_, i) => (
                   <Star key={i} className="w-5 h-5 text-[#DC2626] fill-[#DC2626]" />
                 ))}
               </div>
-              <p className="text-[#9CA3AF] text-sm">Based on Google Reviews</p>
+              <p className="text-[#9CA3AF] text-sm">53+ Google Reviews</p>
             </div>
           </div>
         </div>

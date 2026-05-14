@@ -29,8 +29,8 @@ export function SplashScreen({ onComplete }: SplashScreenProps) {
     <div className="splash-container">
       {/* Word Container with Impact Shake */}
       <div className="splash-word-group">
-        <span className="splash-body">BODY</span>
-        <span className="splash-lab">LAB</span>
+        <span className="splash-body">ELITE</span>
+        <span className="splash-lab">GYM</span>
       </div>
 
       {/* Chromatic Glitch Overlay - flashes at impact moment */}

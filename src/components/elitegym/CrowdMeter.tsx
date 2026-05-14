@@ -163,7 +163,7 @@ export function CrowdMeter() {
               Crowd <span className="text-[#DC2626]">Meter</span>
             </h2>
             <p className="text-[#9CA3AF] text-lg max-w-2xl">
-              Skip the wait. See when BodyLab is dead quiet or packed wall-to-wall — before you
+              Skip the wait. See when Elite Gym is dead quiet or packed wall-to-wall — before you
               drive in. Every squat rack, bench, and cable machine is yours at the right time.
             </p>
           </div>
@@ -376,7 +376,7 @@ export function CrowdMeter() {
           {/* Tip */}
           <div className="border-b md:border-b-0 md:border-r border-[#333333] bg-black p-6">
             <p className="text-[#DC2626] text-[10px] uppercase tracking-[0.3em] mb-2">
-              BodyLab Insider Tip — {currentDay.day}
+              Elite Gym Insider Tip — {currentDay.day}
             </p>
             <p className="text-white text-sm leading-relaxed">
               {currentDay.tip}
